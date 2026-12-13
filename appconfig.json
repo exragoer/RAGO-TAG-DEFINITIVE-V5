@@ -1,0 +1,16 @@
+{
+	"appName": "Vorago Tag",
+	"description": "Vorago tag tool",
+	"appUrl":"./",
+	"configUrl":"./appconfig.json",
+	"iconUrl": "images/vorago.png",
+	"defaultWidth": 100,
+	"defaultHeight": 50,
+	"minWidth": 50,
+	"minHeight": 20,
+	"maxWidth": 400,
+	"maxHeight": 500,
+	"requestHandlers": [ ],
+	"activators": [ ],
+	"permissions": "overlay,pixel,gamestate"
+}
