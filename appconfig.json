@@ -3,7 +3,7 @@
 	"description": "Vorago tag tool",
 	"appUrl":"./",
 	"configUrl":"./appconfig.json",
-	"iconUrl": "voragoicon.ico",
+	"iconUrl": "images/logo.png",
 	"defaultWidth": 100,
 	"defaultHeight": 50,
 	"minWidth": 50,
